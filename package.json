@@ -1,0 +1,28 @@
+{
+  "name": "plate-static-findpath-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Benchmark for PlateStatic findPath O(n²) optimization",
+  "scripts": {
+    "bench": "tsx benchmark.ts",
+    "bench:before": "tsx benchmark.ts --before",
+    "bench:after": "tsx benchmark.ts --after",
+    "bench:compare": "tsx benchmark.ts --compare"
+  },
+  "dependencies": {
+    "@platejs/basic-nodes": "^52.3.9",
+    "@platejs/code-block": "^52.3.9",
+    "@platejs/core": "^52.3.9",
+    "@platejs/indent": "^52.3.9",
+    "@platejs/link": "^52.3.9",
+    "@platejs/list": "^52.3.9",
+    "@platejs/media": "^52.3.9",
+    "@platejs/table": "^52.3.9",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.2"
+  }
+}
